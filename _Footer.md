@@ -1,0 +1,1 @@
+**2020 - Criado por Wesley Ozebe, licença MIT.**
