@@ -1,12 +1,8 @@
-#Gestão de recursos humanos
+# Gestão de recursos humanos
 
 Nessa página você encontrará as informações necessárias para o gerenciamento de cadastros das tabelas.
 
 Versão da documentação em conformidade com a versão 1.0.4 do módulo de recursos humanos
-
-**Conteúdo da página**
-
-[TOC]
 
 ## Esquema atual das tabelas de RH
 ![RH_TABELAS](https://i.imgur.com/ERUJ81Y.png)
@@ -19,14 +15,14 @@ Os cadastros iniciais são necessários para os outros cadastros, no módulo de 
 - rh_pessoa_fisica
 - rh_funcionario
 
-###Cadastros opcionais mas essenciais em usos reais
+### Cadastros opcionais mas essenciais em usos reais
 - rh_dependente
 - rh_funcionario_dependente
 - rh_area_profissao
 - rh_tipo_profissao
 - rh_profissao
 
-###Cadastro de escolaridade e situações escolares
+### Cadastro de escolaridade e situações escolares
 
 *Exemplos escolaridade:*
 - Ensino Fundamental (1° - 8° série)
@@ -61,7 +57,7 @@ VALUES
 ('Cursando', current_timestamp);
 ```
 
-###Cadastro de jornadas de trabalho
+### Cadastro de jornadas de trabalho
 
 Para realizar o cadastro de um funcionário, é necessário ter uma jornada de trabalho especificada, desse modo é necessário ter pelo menos 1(um) cadastro na tabela rh_jornada_trabalho
 
